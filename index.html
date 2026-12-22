@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ro">
+  
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pensiunea Margareta, retragere boutique în inima munților">
+  <meta name="keywords" content="pensiune, cazare, bootstrap">
+  <meta name="author" content="Iftime Ioana">
+
+  <title>Pensiunea Margareta</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f6f3ee;
+      color: #242625;
+      overflow-x: hidden;}
+
+    h1, h2, h3, h4, .navbar-brand {
+      font-family: 'Playfair Display', serif;}
+
+    .navbar {
+      background-color: #f6f3ee;
+      border-bottom: 1px solid #dcd6cc;}
+
+  
+    .hero-margareta {
+      padding: 28px 0 36px 0;}
+
+    #caruselMargareta {
+      background-color: #fffdf9;
+      border: 1px solid #dcd6cc;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative; }
+
+    .slide-media img {
+      width: 100%;
+      height: 470px;
+      object-fit: cover;
+      display: block; }
+
+    .slide-panou {
+      padding: 36px 40px 56px 40px;
+      background-color: #fffdf9; }
+
+    .slide-eticheta {
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #a45a3d;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 10px; }
+
+    #caruselMargareta .carousel-indicators {
+      position: static;
+      margin: 0;
+      padding: 14px 20px;
+      justify-content: flex-start;
+      gap: 8px;
+      background-color: #f2ede4;
+      border-top: 1px solid #dcd6cc;}
+
+    #caruselMargareta .carousel-indicators [data-bs-target] {
+      width: 34px;
+      height: 6px;
+      border-radius: 999px;
+      border: 0;
+      background-color: #b7afa3;
+      opacity: 1;
+      margin: 0;
+      text-indent: 0; }
+
+    #caruselMargareta .carousel-indicators .active {
+      background-color: #a45a3d;
+      width: 52px; }
+
+    .controale-carusel {
+      display: flex;
+      gap: 10px;
+      margin-top: 24px  }
+
+    .controale-carusel .carousel-control-prev,
+    .controale-carusel .carousel-control-next {
+      position: static;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #3a4238;
+      opacity: 1; }
+
+    .controale-carusel .carousel-control-prev:hover,
+    .controale-carusel .carousel-control-next:hover {
+      background-color: #a45a3d; }
+
+    .controale-carusel .carousel-control-prev-icon,
+    .controale-carusel .carousel-control-next-icon {
+      width: 18px;
+      height: 18px; }
+
+    .sectiune-pattern {
+      background-image: url('pattern1_2.jpg');
+      background-repeat: repeat;
+      background-color: #f6f3ee;
+      border-top: 1px solid #dcd6cc;
+      border-bottom: 1px solid #dcd6cc;  }
+
+    .card-camera {
+      background-color: #fffdf9;
+      border: 1px solid #dcd6cc;
+      border-radius: 12px;
+      overflow: hidden;   }
+
+    .card-camera img {
+      height: 210px;
+      object-fit: cover; }
+
+    .btn-teracota {
+      background-color: #a45a3d;
+      color: #ffffff;
+      border: none; }
+
+    .btn-teracota:hover {
+      background-color: #87472e;
+      color: #ffffff; }
+
+    .eyebrow {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #a45a3d;
+      font-weight: 700; }
+
+    footer {
+      background-color: #3a4238;
+      color: #e8e5df; }
+
+    footer a {
+      color: #e8e5df; }
+
+    @media (max-width: 991px) {
+      .slide-media img {
+        height: 310px;}
+
+      .slide-panou {
+        padding: 24px 20px 28px 20px;  }
+    
+      }
+  </style>
+
+
+</head>
+
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top py-3">
+
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">Pensiunea Margareta</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Comută navigația">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="meniuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#acasa">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cazare">Cazare</a></li>
+          <li class="nav-item"><a class="nav-link" href="#facilitati">Facilități</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </nav>
+
+  <header id="acasa" class="hero-margareta">
+
+    <div class="container">
+      <div id="caruselMargareta" class="carousel slide" data-bs-ride="false" data-bs-interval="false" data-bs-wrap="true">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row g-0 align-items-center">
+              <div class="col-lg-7 col-12 slide-media">
+
+                <img src="pensiunea-caprioara-1.jpg" alt="Pensiunea Margareta înconjurată de pădure">
+              </div>
+              <div class="col-lg-5 col-12 slide-panou">
+                <span class="slide-eticheta">1 / 5 </span>
+
+                <h1 class="display-6 fw-bold mb-3">Pensiunea Margareta</h1>
+                <p class="text-secondary mb-4">Liniștea pură a munților...</p>
+
+                <a href="#cazare" class="btn btn-teracota">Vezi camerele</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-0 align-items-center">
+              <div class="col-lg-7 col-12 slide-media">
+
+                <img src="camera1.jpg" alt="Cameră">
+
+              </div>
+
+              <div class="col-lg-5 col-12 slide-panou">
+                <span class="slide-eticheta">2 / 5</span>
+                <h2 class="h2 fw-bold mb-3">Camere</h2>
+                <p class="text-secondary mb-4">Spații primitoare, ideale pentru odihnă.</p>
+                <a href="#cazare" class="btn btn-teracota">Descoperă tarifele</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-0 align-items-center">
+              <div class="col-lg-7 col-12 slide-media">
+
+                <img src="bar.jpg" alt="Bar">
+
+              </div>
+
+              <div class="col-lg-5 col-12 slide-panou">
+                <span class="slide-eticheta">3 / 5 Lounge</span>
+                <h2 class="h2 fw-bold mb-3">Bar </h2>
+                <p class="text-secondary mb-4">Băuturi de orice tip.</p>
+                <a href="#facilitati" class="btn btn-teracota">Vezi alte facilități</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-0 align-items-center">
+              <div class="col-lg-7 col-12 slide-media">
+
+                <img src="couple-cuddling-laughing-bed-morning_23-2147992072.jpg" alt="Cuplu în pat">
+
+              </div>
+
+              <div class="col-lg-5 col-12 slide-panou">
+                <span class="slide-eticheta">4 / 5 </span>
+                <h2 class="h2 fw-bold mb-3">Dimineți lente în cuplu</h2>
+                <p class="text-secondary mb-4">Confort, lumină naturală și un ritm fără grabă pentru zile memorabile.</p>
+                <a href="#contact" class="btn btn-teracota">Rezervă acum</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-0 align-items-center">
+              <div class="col-lg-7 col-12 slide-media">
+
+                <img src="camertista.jpg" alt="Cameristă așezând prosoape albe impecabile pe pat">
+
+              </div>
+
+              <div class="col-lg-5 col-12 slide-panou">
+                <span class="slide-eticheta">5 / 5 </span>
+                <h2 class="h2 fw-bold mb-3">Servicii și atenție la detalii</h2>
+                <p class="text-secondary mb-4">Curățenie impecabilă și grijă pentru fiecare oaspete.</p>
+                <a href="#despre" class="btn btn-teracota">Povestea noastră</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap align-items-center justify-content-between bg-light border-top px-3 py-2">
+          <div class="carousel-indicators border-0 bg-transparent p-0">
+            <button type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="4" aria-label="Slide 5"></button>
+          </div>
+
+          <div class="controale-carusel m-0">
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselMargareta" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Înapoi</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselMargareta" data-bs-slide-to="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Înainte</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+   
+    <section id="despre" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 col-md-12">
+            <span class="eyebrow d-block mb-2">Povestea locului</span>
+            <h2 class="h2 fw-bold mb-4">Despre noi</h2>
+            <h3 class="h5 fw-bold mb-3">Un sanctuar pentru cei care iubesc simplitatea</h3>
+            <p class="text-secondary">Pensiunea Margareta îmbină textura caldă a lemnului natural cu lumina blândă a munților. Situată la marginea pădurii, pensiunea oferă o atmosferă intimă, departe de ritmul alert al orașului.</p>
+            <p class="text-secondary mb-0">Fiecare cameră a fost amenajată cu grijă pentru detalii, textile moi și priveliști care te invită să încetinești și să te bucuri de prezent.</p>
+          </div>
+          <div class="col-lg-6 col-md-12">
+            <img src="mountains-1403573.jpg" class="img-fluid rounded w-100" alt="desen cabana">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="cazare" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="h2 fw-bold">Cazare</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 card-camera">
+              <img src="bedroom4.jpg" class="card-img-top" alt="Cameră">
+              <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h3 class="h6 fw-bold mb-0">Cameră single</h3>
+                      <span class="badge bg-success">Disponibil</span>
+              </div>
+
+              <div class="card-body">
+                <p class="card-text text-secondary small">Pat mare, decor frumos si priveliște frumoasă.</p>
+              </div>
+              <div class="card-footer bg-white fw-bold">100 de lei pe noapte.</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 card-camera">
+              <img src="bedroom9.jpg" class="card-img-top" alt="Cameră premium">
+              <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h3 class="h6 fw-bold mb-0">Cameră Premium</h3>
+                      <span class="badge bg-success">Disponibil</span>
+              </div>
+
+              <div class="card-body">
+                <p class="card-text text-secondary small">Ideală pentru cupluri.</p>
+              </div>
+              <div class="card-footer bg-white fw-bold">250 de lei pe noapte.</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 card-camera">
+              <img src="bedroom8.jpg" class="card-img-top" alt="Cameră cu 2 paturi">
+              <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h3 class="h6 fw-bold mb-0">Cameră friendly</h3>
+                  <span class="badge bg-success">Disponibil</span>
+
+              </div>
+              <div class="card-body">
+                <p class="card-text text-secondary small">Ideală pentru prieteni.</p>
+              </div>
+              <div class="card-footer bg-white fw-bold">250 de lei pe noapte.</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 card-camera">
+              <img src="feet-water.jpg" class="card-img-top" alt="Picioare in apă">
+              <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h3 class="h6 fw-bold mb-0">Pachet Spa</h3>
+                  <span class="badge bg-success">Disponibil</span>
+  
+              </div>
+              <div class="card-body">
+                <p class="card-text text-secondary small">Acces privat la facilități spa.</p>
+              </div>
+              <div class="card-footer bg-white fw-bold">150 de lei pe zi.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="facilitati" class="py-5 sectiune-pattern">
+      <div class="container">
+        <div class="text-center mb-5">
+    
+          <h2 class="h2 fw-bold">Facilități incluse</h2>
+        </div>
+
+        <div class="row g-4 text-center">
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="p-4 rounded h-100 bg-white border">
+              <h3 class="h5 fw-bold mb-2">Restaurant</h3>
+              <p class="text-secondary small mb-0">Delicatese tradiționale...</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="p-4 rounded h-100 bg-white border">
+              <h3 class="h5 fw-bold mb-2">Wi-Fi plus Parcare privată</h3>
+              <p class="text-secondary small mb-0">Conexiune rapidă și parcare gratuită chiar lângă pensiune.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12 col-sm-12">
+            <div class="p-4 rounded h-100 bg-white border">
+              <h3 class="h5 fw-bold mb-2"> Drumeții</h3>
+              <p class="text-secondary small mb-0">Trasee marcate care pornesc direct din curte spre pădure și punctele de belvedere.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="contact" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5 col-md-12">
+          
+            <h2 class="h2 fw-bold mb-3">Contact</h2>
+
+            <p class="text-secondary mb-4">Scrieți-ne perioada dorită, iar noi vă răspundem rapid cu disponibilitatea și recomandările noastre.</p>
+            <ul class="list-unstyled text-secondary">
+
+              <li class="mb-2">Strada Margareta, Vatra Dornei</li>
+              <li class="mb-2">+40 749 124 406</li>
+              <li class="mb-2">rezervari@pensiuneamargareta.ro</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7 col-md-12">
+            <form class="p-4 rounded bg-white border">
+              <div class="row g-3">
+                <div class="col-md-6">
+
+                  <label for="nume" class="form-label fw-semibold">Nume complet</label>
+                  <input type="text" class="form-control" id="nume" placeholder="Ex: Maria Margareta">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">Adresă de email</label>
+                  <input type="email" class="form-control" id="email" placeholder="exemplu@email.ro">
+                </div>
+
+                <div class="col-12">
+                  <label for="mesaj" class="form-label fw-semibold">Detalii rezervare</label>
+                  <textarea class="form-control" id="mesaj" rows="4" placeholder="Perioada dorită, camera preferată, număr de persoane..." required></textarea>
+                </div>
+           
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-5">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4 col-sm-12">
+          <p class="mb-0 small"> 2026 Pensiunea Margareta. Toate drepturile rezervate.</p>
+        </div>
+        <div class="col-md-4 col-sm-12 text-md-center">
+          <p class="mb-0 small">+40 740 123 456 - rezervari@pensiuneamargareta.ro</p>
+        </div>
+
+        <div class="col-md-4 col-sm-12 text-md-end">
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="me-3" aria-label="Facebook">
+            <img src="images.jfif" alt="logo Facebook" width="45" height="45">
+          </a>
+
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="me-3" aria-label="Instagram">
+            <img src="images (2).jfif" alt="logo Instagram" width="45" height="45">
+          </a>
+       
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+        
+
+
